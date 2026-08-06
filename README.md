@@ -13,13 +13,17 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 
 - ✅ **Module 1: JavaScript Basics** (Days 1–5)
   Variables (`let`/`const`), all 8 data types, arithmetic/assignment/comparison/logical operators, template literals, type conversion, truthy & falsy values
-- 🔜 **Module 2: Conditional Logic** — up next
+- ✅ **Module 2: Conditional Logic** (Day 6)
+  `if`/`else`/`else if`, nested conditions, ternary operator, `switch` statements, logical operators (`&&`, `||`, `!`)
+
+- 🔜 **Module 3: Functions** — up next
 
 ## Mini Projects
 
 - [Age Calculator](MODULE1/ageCalculator.js): calculates age from birth year
 - [Temperature Converter](MODULE1/temperature-converter.js): converts Celsius to Fahrenheit and Kelvin
 - [Tip Calculator](MODULE1/tipCalculator.js): calculates tip amount and total bill
+- [Grade Checker](MODULE2/grade_checker.js) — checks grade based on score, using Nigeria's university grading scale
 
 ## Why I'm doing this
 
