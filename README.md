@@ -26,8 +26,8 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 - [Age Calculator](MODULE1/ageCalculator.js): calculates age from birth year
 - [Temperature Converter](MODULE1/temperature-converter.js): converts Celsius to Fahrenheit and Kelvin
 - [Tip Calculator](MODULE1/tipCalculator.js): calculates tip amount and total bill
-- [Grade Checker](MODULE2/grade_checker.js) — checks grade based on score, using Nigeria's university grading scale
-- [Calculator](MODULE3/calculator.js) — Started with four separate functions (add, subtract, multiply, divide), each reusable on its own. Then combined them into a single `calculate(a, b, operation)` function using a switch statement, so one function can handle any operation by calling the right one internally. Also handles divide-by-zero with a friendly message instead of letting it silently return Infinity.
+- [Grade Checker](MODULE2/grade_checker.js): checks grade based on score, using Nigeria's university grading scale
+- [Calculator](MODULE3/mini-calculator.js): Started with four separate functions (add, subtract, multiply, divide), each reusable on its own. Then combined them into a single `calculate(a, b, operation)` function using a switch statement, so one function can handle any operation by calling the right one internally. Also handles divide-by-zero with a friendly message instead of letting it silently return Infinity.
 
 ## Why I'm doing this
 
