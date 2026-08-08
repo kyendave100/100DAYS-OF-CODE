@@ -16,7 +16,7 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 - ✅ **Module 2: Conditional Logic** (Day 6)
   `if`/`else`/`else if`, nested conditions, ternary operator, `switch` statements, logical operators (`&&`, `||`, `!`)
 
-- - ✅ **Module 3: Functions** (Day 7 and 8)
+- ✅ **Module 3: Functions** (Day 7 and 8)
   Function declarations, parameters/arguments, return values, function expressions, arrow functions, default parameters, scope, Boolean functions, functions + conditions
 
 - 🔜 **Module 4: Arrays** — up next
