@@ -19,7 +19,10 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 - ✅ **Module 3: Functions** (Day 7 and 8)
   Function declarations, parameters/arguments, return values, function expressions, arrow functions, default parameters, scope, Boolean functions, functions + conditions
 
-- 🔜 **Module 4: Arrays** — up next
+- ✅ **Module 4: Arrays** (Day 9)
+  Creating/accessing/updating arrays, `.length`, `push()`/`pop()`, `shift()`/`unshift()`, `includes()`/`indexOf()`, `slice()`/`splice()`
+
+- 🔜 **Module 5: Loops** — up next
 
 ## Mini Projects
 
@@ -28,6 +31,7 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 - [Tip Calculator](MODULE1/tipCalculator.js): calculates tip amount and total bill
 - [Grade Checker](MODULE2/grade_checker.js): checks grade based on score, using Nigeria's university grading scale
 - [Calculator](MODULE3/mini-calculator.js): Started with four separate functions (add, subtract, multiply, divide), each reusable on its own. Then combined them into a single `calculate(a, b, operation)` function using a switch statement, so one function can handle any operation by calling the right one internally. Also handles divide-by-zero with a friendly message instead of letting it silently return Infinity.
+- [Student List Manager](MODULE4/studentListManager.js) — six reusable functions (add, remove, check enrollment, find position, update name, count) working together on a shared student array, using every core array method from this module
 
 ## Why I'm doing this
 
