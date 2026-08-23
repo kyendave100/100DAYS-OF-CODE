@@ -25,7 +25,10 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 - ✅ **Module 5: Loops** (Day 10 - 12)
   `for`, `while`, `do...while`, `for...of`, looping through arrays, `break`, `continue`, nested loops
 
-- 🔜 **Module 6: Objects** — up next
+- ✅ **Module 6: Objects** (Day 13-15)
+  Object literals, properties, methods, dot/bracket notation, adding/updating/deleting properties, nested objects, arrays of objects
+
+- 🔜 **Module 7: Higher-Order Functions & Array Methods** — up next
 
 ## Mini Projects
 
@@ -36,6 +39,7 @@ Research → Explain in my own words → Get challenged on it → Predict code o
 - [Calculator](MODULE3/mini-calculator.js): Started with four separate functions (add, subtract, multiply, divide), each reusable on its own. Then combined them into a single `calculate(a, b, operation)` function using a switch statement, so one function can handle any operation by calling the right one internally. Also handles divide-by-zero with a friendly message instead of letting it silently return Infinity.
 - [Student List Manager](MODULE4/studentListManager.js) — six reusable functions (add, remove, check enrollment, find position, update name, count) working together on a shared student array, using every core array method from this module
 - [Number Analyzer](MODULE5/numberAnalyzer.js) — Takes an array of numbers and analyzes it in a single pass through a loop, tracking the sum, average, largest, smallest, and count of even/odd numbers all at once — rather than looping through the array separately for each stat. Prints a readable summary and also returns everything as an object, so the results can be reused elsewhere in code if needed.
+- [Student Profile System](MODULE6/studentProfileSystem.js) — six functions (add, find, update GPA, add/remove course, display profile) operating on an array of richly nested student objects (personal info, address, and academics all nested together). Reuses a single search function across multiple operations instead of duplicating lookup logic, and handles edge cases like duplicate courses and missing students gracefully using truthy/falsy checks.
 
 ## Why I'm doing this
 
